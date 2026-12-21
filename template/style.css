@@ -1,0 +1,138 @@
+@font-face{font-family:Bebas;src:url(../assets/fonts/BebasNeue-Regular.ttf)}
+@font-face{font-family:Poppins;font-weight:400;src:url(../assets/fonts/Poppins-Regular.ttf)}
+@font-face{font-family:Poppins;font-weight:500;src:url(../assets/fonts/Poppins-Medium.ttf)}
+@font-face{font-family:Poppins;font-weight:600;src:url(../assets/fonts/Poppins-SemiBold.ttf)}
+@font-face{font-family:Poppins;font-weight:700;src:url(../assets/fonts/Poppins-Bold.ttf)}
+
+:root{
+  --navy:#1b2a6b; --peri:#7b8fff; --peri2:#a5b4ff; --cream:#f1f0e8;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#050c2e;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Poppins,sans-serif;color:#fff;
+  background:#071240}
+#stage>*{position:absolute}
+#infoScene>*,#titikScene>*,#rang>*,#outro>*,.card,.cap,.row{position:absolute}
+.bebas{font-family:Bebas,Impact,sans-serif;letter-spacing:1px;line-height:1;white-space:nowrap}
+
+#bg{inset:0;background:
+  radial-gradient(ellipse 85% 60% at 50% 48%, #1f4db0 0%, #153783 32%, #0c2160 58%, #07133f 100%)}
+#grid{inset:0;opacity:.07;background-image:linear-gradient(#9db2ff 1px,transparent 1px),linear-gradient(90deg,#9db2ff 1px,transparent 1px);background-size:90px 90px}
+#dots i{position:absolute;border-radius:50%;background:#cfe0ff}
+
+#map{left:0;top:0;transform-origin:0 0;will-change:transform}
+#map img{position:absolute;display:block;max-width:none}
+
+#fx{inset:0;pointer-events:none}
+#fx>*{position:absolute;inset:0;opacity:0}
+.tint{mix-blend-mode:screen}
+#fx-cold{background:radial-gradient(ellipse 80% 55% at 50% 60%, rgba(56,189,248,.35), transparent 70%)}
+#fx-heat{background:radial-gradient(ellipse 90% 60% at 50% 55%, rgba(255,110,40,.42), transparent 72%)}
+#fx-green{background:radial-gradient(ellipse 90% 70% at 50% 50%, rgba(30,160,90,.25), transparent 75%)}
+#fx-orange{background:radial-gradient(ellipse 80% 55% at 50% 60%, rgba(255,150,40,.28), transparent 70%)}
+#fx-wind{background:radial-gradient(ellipse 80% 55% at 50% 60%, rgba(125,150,255,.22), transparent 70%)}
+#rain i{position:absolute;width:3px;height:150px;border-radius:2px;background:linear-gradient(to bottom,transparent,rgba(190,230,255,.55));transform-origin:50% 0}
+#bubbles i{position:absolute;border-radius:50%;border:3px solid rgba(255,170,80,.6);background:rgba(255,150,40,.08)}
+#winds i{position:absolute;height:4px;border-radius:3px;background:linear-gradient(to right,transparent,rgba(190,205,255,.6),transparent)}
+#snow i{position:absolute;border-radius:50%;background:rgba(210,240,255,.8)}
+
+#shade{left:0;top:1180px;width:1080px;height:740px;opacity:0;background:linear-gradient(to bottom,rgba(4,12,50,0) 0%,rgba(4,12,50,.62) 45%,rgba(4,12,50,.88) 100%)}
+#trail{left:0;top:0}
+#pins{left:0;top:0;width:1080px;height:1920px}
+.pin{position:absolute;left:0;top:0;width:64px;height:86px;margin:-86px 0 0 -32px;transform-origin:50% 100%}
+.pin svg{width:64px;height:86px;display:block;filter:drop-shadow(0 6px 8px rgba(0,0,10,.45))}
+.pin b{position:absolute;left:0;top:12px;width:64px;text-align:center;font:700 25px/32px Poppins,sans-serif}
+.ripple{position:absolute;left:0;top:0;width:170px;height:170px;margin:-85px 0 0 -85px;border-radius:50%;border:4px solid currentColor;transform:scale(.3);opacity:0}
+.chip{position:absolute;left:0;top:0;padding:7px 20px;border-radius:30px;background:#fff;color:#14225f;font:700 24px/30px Poppins,sans-serif;letter-spacing:.5px;white-space:nowrap;box-shadow:0 6px 14px rgba(0,0,20,.35)}
+
+/* header */
+#header{left:0;top:0;width:1080px;height:170px;background:var(--peri);overflow:hidden}
+#header .stripes{position:absolute;right:0;top:0;width:560px;height:170px}
+#header .stripes i{position:absolute;top:0;height:170px;width:74px;background:var(--peri2);transform:skewX(-28deg)}
+#header .stripes i:nth-child(1){left:20px;width:48px;background:#97a8ff}
+#header .stripes i:nth-child(2){left:120px;width:72px}
+#header .stripes i:nth-child(3){left:230px;width:72px}
+#header .stripes b{position:absolute;right:-30px;top:0;height:170px;width:150px;background:#1b2a6b;transform:skewX(-28deg)}
+#header .h1{position:absolute;left:50px;top:30px;font:400 76px/1 Bebas;letter-spacing:1px;color:#f4f5ff;text-shadow:0 4px 0 rgba(27,42,107,.25)}
+#header .h2{position:absolute;left:52px;top:112px;font:700 22px/1 Poppins;letter-spacing:3.5px;color:var(--navy)}
+
+#ring1,#ring2{border-radius:50%;border:2px solid rgba(160,185,255,.35)}
+#logoBig{width:226px;height:226px;border-radius:50%;box-shadow:0 0 60px rgba(120,170,255,.55)}
+
+#title{left:0;top:0;width:1080px;height:1920px}
+#title>div{position:absolute;left:0;width:1080px;text-align:center;color:#fff;text-shadow:0 8px 24px rgba(0,0,30,.55)}
+#tIk{top:742px;font-size:262px;letter-spacing:-3px}
+#tPar{top:990px;font-size:162px;letter-spacing:-1px}
+#tPill{top:1186px;left:110px!important;width:860px!important;height:118px;border-radius:60px;background:var(--peri);color:var(--navy)!important;font-size:92px;line-height:122px;text-shadow:none!important}
+#tBln{top:1388px;font-size:104px;display:flex;align-items:center;justify-content:center;gap:26px}
+#tBln u{display:block;width:120px;height:3px;background:#fff;opacity:.9;text-decoration:none}
+
+#infoScene{inset:0}
+#iTitle{left:0;top:120px;width:1080px;text-align:center;font-size:112px;text-shadow:0 6px 20px rgba(0,0,30,.5)}
+#iSub{left:0;top:246px;width:1080px;text-align:center;font:600 27px/1 Poppins;letter-spacing:4px;color:var(--peri2)}
+#iCard{left:90px;top:330px;width:900px;height:900px;border-radius:32px;background:#fff;padding:0;overflow:hidden;box-shadow:0 30px 90px rgba(0,0,30,.6),0 0 0 8px rgba(255,255,255,.95)}
+#iImg{width:100%;height:100%;object-fit:cover;display:block}
+
+#titikScene{inset:0}
+#kTitle{left:0;top:236px;width:1080px;text-align:center;font-size:112px}
+#kSub{left:0;top:352px;width:1080px;text-align:center;font:400 27px/1 Poppins;color:#c3cdff;letter-spacing:.5px}
+#kCap{left:0;top:1500px;width:1080px;text-align:center}
+#kCap1,#kCap2{font-size:88px;text-shadow:0 6px 18px rgba(0,0,30,.6)}
+#kCap2{color:var(--peri);margin-top:6px}
+
+#logoSmall{width:104px;height:104px;left:488px;top:48px;border-radius:50%;box-shadow:0 0 30px rgba(120,170,255,.4)}
+#progress{left:0;top:176px;width:1080px;height:16px}
+#progress i{position:absolute;top:0;height:14px;border-radius:7px;background:rgba(255,255,255,.28);overflow:hidden}
+#progress i b{position:absolute;left:0;top:0;bottom:0;border-radius:7px}
+
+#connector{width:6px;left:537px;top:760px;height:114px;transform-origin:50% 100%}
+
+.card{left:95px;top:236px;width:890px;height:524px;border-radius:46px;background:var(--cream);border:12px solid;box-shadow:0 22px 60px rgba(0,0,25,.5),0 0 50px var(--glow)}
+.card .ico{position:absolute;left:34px;top:50px;width:196px;height:280px;object-fit:contain;object-position:center top}
+.card .ttl{position:absolute;left:262px;top:24px;width:560px;font:600 45px/1.12 Poppins;color:#1d2b6b}
+.card .rule{position:absolute;left:262px;top:130px;width:560px;height:4px;background:#111}
+.card .val{position:absolute;left:262px;top:128px;font:400 218px/1 Bebas;letter-spacing:0;white-space:nowrap}
+.card .val small{font:700 48px/1 Poppins;margin-left:12px;letter-spacing:0}
+.card .bar{position:absolute;left:34px;top:340px;width:800px;height:16px;border-radius:8px;background:#d9d7cc}
+.card .bar b{position:absolute;left:0;top:0;bottom:0;border-radius:8px}
+.card .bar i{position:absolute;top:-6px;width:28px;height:28px;margin-left:-14px;border-radius:50%;border:5px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+.card .sc{position:absolute;top:366px;font:500 21px/1 Poppins;color:#6d6f7e}
+.card .tgl{position:absolute;left:34px;top:410px;font:500 27px/1 Poppins;color:#222}
+.card .lok{position:absolute;left:34px;top:450px;width:810px;font:700 29px/1.1 Poppins;color:#0f1d52;white-space:nowrap}
+
+.cap{left:0;width:1080px;text-align:center}
+.cap1,.cap2{position:absolute;left:0;width:1080px;text-align:center;font:400 120px/1 Bebas;letter-spacing:0;text-shadow:0 6px 20px rgba(0,0,30,.7);white-space:nowrap}
+.cap1{top:1500px;color:#fff}
+.cap2{top:1630px}
+
+#rang{inset:0}
+#rTitle{left:0;top:236px;width:1080px;text-align:center;font-size:150px;letter-spacing:4px}
+#rSub{left:0;top:402px;width:1080px;text-align:center;font:500 25px/1 Poppins;letter-spacing:1.5px;color:#b3c0ff}
+#rLine{left:350px;top:446px;width:380px;height:4px;border-radius:2px;background:var(--peri)}
+#rRows{left:0;top:520px;width:1080px}
+.row{position:absolute;left:48px;width:984px;height:190px;border-radius:30px;background:var(--cream);border:8px solid;box-shadow:0 12px 30px rgba(0,0,25,.45)}
+.row img{position:absolute;left:22px;top:20px;width:120px;height:140px;object-fit:contain}
+.row .a{position:absolute;left:168px;top:34px;font:600 36px/1.1 Poppins;color:#1d2b6b;white-space:nowrap}
+.row .b{position:absolute;left:168px;top:96px;font:400 26px/1.1 Poppins;color:#5b5f78;white-space:nowrap}
+.row .v{position:absolute;right:34px;top:14px;font:400 128px/1 Bebas;white-space:nowrap;text-align:right}
+.row .v small{font:700 34px/1 Poppins;margin-left:8px}
+#rSrc{left:0;top:1640px;width:1080px;text-align:center;font:400 24px/1.55 Poppins;color:#9fb0ff}
+
+#outro{inset:0}
+#oLogo{left:427px;top:352px;width:226px;height:226px;border-radius:50%;box-shadow:0 0 60px rgba(120,170,255,.55)}
+#outro .bebas{left:0;width:1080px;text-align:center;text-shadow:0 8px 24px rgba(0,0,30,.55)}
+#o1{top:736px;font-size:140px}
+#o2{top:876px;font-size:122px}
+#o3{top:1006px;font-size:122px;color:var(--peri)}
+#oInfo{left:0;top:1226px;width:1080px;text-align:center;font:400 26px/1 Poppins;color:#e6ebff}
+.pill{position:absolute;height:86px;border-radius:44px;background:#fff;color:#14225f;font:700 38px/86px Poppins;text-align:center;padding:0 40px 0 100px;white-space:nowrap;box-shadow:0 8px 20px rgba(0,0,20,.35)}
+.pill:before{content:"";position:absolute;left:12px;top:11px;width:64px;height:64px;border-radius:50%;background:var(--peri)}
+.pill svg{position:absolute;left:24px;top:23px;width:40px;height:40px}
+#oWeb{top:1330px}
+#oSos{top:1440px}
+#oSrc{left:0;top:1780px;width:1080px;text-align:center;font:400 22px/1.5 Poppins;color:#8697e8}
+
+#footer{left:0;top:1850px;width:1080px;height:70px;background:var(--peri);display:flex;align-items:center;justify-content:center;gap:0;color:#172465;font:500 24px/1 Poppins}
+#footer .seg{display:flex;align-items:center;gap:14px;padding:0 34px}
+#footer i{width:3px;height:38px;background:#172465;display:block}
+#footer .ic{width:34px;height:34px}
