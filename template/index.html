@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Ikhtisar Parameter Iklim - template video</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="bg"></div>
+  <div id="grid"></div>
+  <div id="dots"></div>
+
+  <div id="map"><img id="mapimg" alt=""></div>
+
+  <div id="fx">
+    <div id="fx-cold" class="tint"></div>
+    <div id="fx-heat" class="tint"></div>
+    <div id="fx-green" class="tint"></div>
+    <div id="fx-orange" class="tint"></div>
+    <div id="fx-wind" class="tint"></div>
+    <div id="rain"></div>
+    <div id="bubbles"></div>
+    <div id="winds"></div>
+    <div id="snow"></div>
+  </div>
+
+  <div id="shade"></div>
+  <svg id="trail" viewBox="0 0 1080 1920" width="1080" height="1920">
+    <path id="trailPath" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 17"/>
+    <circle id="trailDot" r="9" fill="#fff"/>
+  </svg>
+  <div id="pins"></div>
+
+  <!-- header BBMKG -->
+  <div id="header">
+    <div class="stripes"><i></i><i></i><i></i><b></b></div>
+    <div class="h1" id="hBalai"></div>
+    <div class="h2" id="hTim"></div>
+  </div>
+
+  <!-- logo besar (intro + judul) -->
+  <div id="ring2"></div><div id="ring1"></div>
+  <img id="logoBig" alt="">
+
+  <!-- judul -->
+  <div id="title">
+    <div id="tIk" class="bebas">IKTHISAR</div>
+    <div id="tPar" class="bebas">PARAMETER IKLIM</div>
+    <div id="tPill" class="bebas"><span id="tWil"></span></div>
+    <div id="tBln" class="bebas"><u></u><span id="tBlnTxt"></span><u></u></div>
+  </div>
+
+  <!-- infografis -->
+  <div id="infoScene">
+    <div id="iTitle" class="bebas">PARAMETER IKLIM</div>
+    <div id="iSub"></div>
+    <div id="iCard"><img id="iImg" alt=""></div>
+  </div>
+
+  <!-- lima titik -->
+  <div id="titikScene">
+    <div id="kTitle" class="bebas">LIMA TITIK PENGAMATAN</div>
+    <div id="kSub"></div>
+    <div id="kCap"><div id="kCap1" class="bebas"></div><div id="kCap2" class="bebas"></div></div>
+  </div>
+
+  <img id="logoSmall" alt="">
+  <div id="progress"></div>
+
+  <div id="connector"></div>
+  <div id="cards"></div>
+  <div id="captions"></div>
+
+  <!-- rangkuman -->
+  <div id="rang">
+    <div id="rTitle" class="bebas">RANGKUMAN</div>
+    <div id="rSub"></div><div id="rLine"></div>
+    <div id="rRows"></div>
+    <div id="rSrc"></div>
+  </div>
+
+  <!-- penutup -->
+  <div id="outro">
+    <img id="oLogo" alt="">
+    <div id="o1" class="bebas"></div>
+    <div id="o2" class="bebas"></div>
+    <div id="o3" class="bebas"></div>
+    <div id="oInfo"></div>
+    <div id="oWeb" class="pill"></div>
+    <div id="oSos" class="pill"></div>
+    <div id="oSrc"></div>
+  </div>
+
+  <div id="footer">
+    <div class="seg"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="#172465" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#172465" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.3" fill="#172465"/></svg><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#172465"/><path d="M13.2 19v-6.3h2.1l.4-2.5h-2.5V8.7c0-.7.3-1.3 1.4-1.3h1.2V5.3c-.2 0-1-.1-1.9-.1-2 0-3.3 1.2-3.3 3.4v1.6H8.5v2.5h2.1V19z" fill="#8da0ff"/></svg><span id="f1"></span></div>
+    <i></i>
+    <div class="seg"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#172465" stroke-width="2"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19M4 7.5h16M4 16.5h16"/></svg><span id="f2"></span></div>
+    <i></i>
+    <div class="seg"><span id="f3"></span></div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
