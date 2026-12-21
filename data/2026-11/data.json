@@ -1,0 +1,46 @@
+{
+ "periode": {
+  "bulan": 11,
+  "tahun": 2026
+ },
+ "wilayah": "SULAWESI - MALUKU",
+ "balai": "BALAI BESAR MKG WILAYAH IV",
+ "tim": "TIM KERJA KLIMATOLOGI",
+ "sumber": [
+  "Sumber data: bmkgsatu.bmkg.go.id",
+  "Data monitoring tanggal 07 Desember 2026"
+ ],
+ "parameter": [
+  {
+   "id": "suhu_min",
+   "nilai": 16,
+   "tanggal": "04 November 2026",
+   "lokasi_id": "minahasa"
+  },
+  {
+   "id": "hujan",
+   "nilai": 221,
+   "tanggal": "22 November 2026",
+   "lokasi_id": "banggai",
+   "lokasi": "Kab. Banggai, Sulawesi Tenggara"
+  },
+  {
+   "id": "suhu_max",
+   "nilai": 37.8,
+   "tanggal": "20, 26, 28 November 2026",
+   "lokasi_id": "konawe_selatan"
+  },
+  {
+   "id": "kelembaban",
+   "nilai": 60,
+   "tanggal": "05 November 2026",
+   "lokasi_id": "baubau"
+  },
+  {
+   "id": "angin",
+   "nilai": 37,
+   "tanggal": "14, 20 November 2026",
+   "lokasi_id": "palu"
+  }
+ ]
+}
