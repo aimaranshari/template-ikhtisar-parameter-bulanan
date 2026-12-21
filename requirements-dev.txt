@@ -1,0 +1,4 @@
+# hanya untuk tools/build_assets.py (membangun ulang peta bergaya, logo, ikon)
+-r requirements.txt
+numpy
+opencv-python-headless

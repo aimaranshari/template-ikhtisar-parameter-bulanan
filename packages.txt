@@ -1,0 +1,3 @@
+chromium
+ffmpeg
+fonts-liberation

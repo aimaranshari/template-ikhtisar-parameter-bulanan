@@ -1,0 +1,5 @@
+streamlit>=1.40
+playwright>=1.48
+streamlit-image-coordinates>=0.1.9
+requests>=2.31
+pillow>=10
