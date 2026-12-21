@@ -1,0 +1,334 @@
+[
+ {
+  "id": "manado",
+  "nama": "Kota Manado",
+  "provinsi": "Sulawesi Utara",
+  "lat": 1.49,
+  "lon": 124.84
+ },
+ {
+  "id": "minahasa",
+  "nama": "Kab. Minahasa",
+  "provinsi": "Sulawesi Utara",
+  "lat": 1.25,
+  "lon": 124.85,
+  "x": 0.357,
+  "y": 0.2709,
+  "catatan": "posisi diambil dari titik pin infografis BMKG"
+ },
+ {
+  "id": "bitung",
+  "nama": "Kota Bitung",
+  "provinsi": "Sulawesi Utara",
+  "lat": 1.44,
+  "lon": 125.19
+ },
+ {
+  "id": "sangihe",
+  "nama": "Kab. Kepulauan Sangihe",
+  "provinsi": "Sulawesi Utara",
+  "lat": 3.6,
+  "lon": 125.5,
+  "pendek": "SANGIHE"
+ },
+ {
+  "id": "gorontalo",
+  "nama": "Kota Gorontalo",
+  "provinsi": "Gorontalo",
+  "lat": 0.54,
+  "lon": 123.06
+ },
+ {
+  "id": "palu",
+  "nama": "Kota Palu",
+  "provinsi": "Sulawesi Tengah",
+  "lat": -0.9,
+  "lon": 119.87,
+  "x": 0.076,
+  "y": 0.4382,
+  "catatan": "posisi diambil dari titik pin infografis BMKG"
+ },
+ {
+  "id": "donggala",
+  "nama": "Kab. Donggala",
+  "provinsi": "Sulawesi Tengah",
+  "lat": -0.68,
+  "lon": 119.74
+ },
+ {
+  "id": "tolitoli",
+  "nama": "Kab. Tolitoli",
+  "provinsi": "Sulawesi Tengah",
+  "lat": 1.04,
+  "lon": 120.81
+ },
+ {
+  "id": "poso",
+  "nama": "Kab. Poso",
+  "provinsi": "Sulawesi Tengah",
+  "lat": -1.4,
+  "lon": 120.75
+ },
+ {
+  "id": "banggai",
+  "nama": "Kab. Banggai",
+  "provinsi": "Sulawesi Tengah",
+  "lat": -0.95,
+  "lon": 122.75,
+  "x": 0.2586,
+  "y": 0.4193,
+  "catatan": "posisi diambil dari titik pin infografis BMKG"
+ },
+ {
+  "id": "morowali",
+  "nama": "Kab. Morowali",
+  "provinsi": "Sulawesi Tengah",
+  "lat": -2.7,
+  "lon": 121.9
+ },
+ {
+  "id": "mamuju",
+  "nama": "Kab. Mamuju",
+  "provinsi": "Sulawesi Barat",
+  "lat": -2.68,
+  "lon": 118.89
+ },
+ {
+  "id": "majene",
+  "nama": "Kab. Majene",
+  "provinsi": "Sulawesi Barat",
+  "lat": -3.54,
+  "lon": 118.97
+ },
+ {
+  "id": "polewali_mandar",
+  "nama": "Kab. Polewali Mandar",
+  "provinsi": "Sulawesi Barat",
+  "lat": -3.43,
+  "lon": 119.34,
+  "pendek": "POLEWALI"
+ },
+ {
+  "id": "makassar",
+  "nama": "Kota Makassar",
+  "provinsi": "Sulawesi Selatan",
+  "lat": -5.14,
+  "lon": 119.41
+ },
+ {
+  "id": "gowa",
+  "nama": "Kab. Gowa",
+  "provinsi": "Sulawesi Selatan",
+  "lat": -5.31,
+  "lon": 119.74
+ },
+ {
+  "id": "maros",
+  "nama": "Kab. Maros",
+  "provinsi": "Sulawesi Selatan",
+  "lat": -4.99,
+  "lon": 119.57
+ },
+ {
+  "id": "parepare",
+  "nama": "Kota Parepare",
+  "provinsi": "Sulawesi Selatan",
+  "lat": -4.01,
+  "lon": 119.63
+ },
+ {
+  "id": "luwu_utara",
+  "nama": "Kab. Luwu Utara",
+  "provinsi": "Sulawesi Selatan",
+  "lat": -2.55,
+  "lon": 120.33,
+  "pendek": "LUWU UT."
+ },
+ {
+  "id": "bone",
+  "nama": "Kab. Bone",
+  "provinsi": "Sulawesi Selatan",
+  "lat": -4.54,
+  "lon": 120.33
+ },
+ {
+  "id": "bulukumba",
+  "nama": "Kab. Bulukumba",
+  "provinsi": "Sulawesi Selatan",
+  "lat": -5.55,
+  "lon": 120.2
+ },
+ {
+  "id": "selayar",
+  "nama": "Kab. Kepulauan Selayar",
+  "provinsi": "Sulawesi Selatan",
+  "lat": -6.12,
+  "lon": 120.47,
+  "pendek": "SELAYAR"
+ },
+ {
+  "id": "kendari",
+  "nama": "Kota Kendari",
+  "provinsi": "Sulawesi Tenggara",
+  "lat": -3.97,
+  "lon": 122.51
+ },
+ {
+  "id": "konawe",
+  "nama": "Kab. Konawe",
+  "provinsi": "Sulawesi Tenggara",
+  "lat": -3.84,
+  "lon": 122.05
+ },
+ {
+  "id": "konawe_selatan",
+  "nama": "Kab. Konawe Selatan",
+  "provinsi": "Sulawesi Tenggara",
+  "lat": -4.35,
+  "lon": 122.05,
+  "pendek": "KONAWE SEL.",
+  "x": 0.218,
+  "y": 0.6558,
+  "catatan": "posisi diambil dari titik pin infografis BMKG"
+ },
+ {
+  "id": "kolaka",
+  "nama": "Kab. Kolaka",
+  "provinsi": "Sulawesi Tenggara",
+  "lat": -4.05,
+  "lon": 121.6
+ },
+ {
+  "id": "muna",
+  "nama": "Kab. Muna",
+  "provinsi": "Sulawesi Tenggara",
+  "lat": -4.84,
+  "lon": 122.72
+ },
+ {
+  "id": "baubau",
+  "nama": "Kota Baubau",
+  "provinsi": "Sulawesi Tenggara",
+  "lat": -5.47,
+  "lon": 122.62,
+  "x": 0.2461,
+  "y": 0.7727,
+  "catatan": "posisi diambil dari titik pin infografis BMKG"
+ },
+ {
+  "id": "ternate",
+  "nama": "Kota Ternate",
+  "provinsi": "Maluku Utara",
+  "lat": 0.79,
+  "lon": 127.38
+ },
+ {
+  "id": "tidore",
+  "nama": "Kota Tidore Kepulauan",
+  "provinsi": "Maluku Utara",
+  "lat": 0.68,
+  "lon": 127.43,
+  "pendek": "TIDORE"
+ },
+ {
+  "id": "halmahera_barat",
+  "nama": "Kab. Halmahera Barat",
+  "provinsi": "Maluku Utara",
+  "lat": 1.06,
+  "lon": 127.48,
+  "pendek": "HALMAHERA BAR."
+ },
+ {
+  "id": "halmahera_utara",
+  "nama": "Kab. Halmahera Utara",
+  "provinsi": "Maluku Utara",
+  "lat": 1.73,
+  "lon": 128.0,
+  "pendek": "HALMAHERA UT."
+ },
+ {
+  "id": "halmahera_selatan",
+  "nama": "Kab. Halmahera Selatan",
+  "provinsi": "Maluku Utara",
+  "lat": -0.63,
+  "lon": 127.5,
+  "pendek": "HALMAHERA SEL."
+ },
+ {
+  "id": "morotai",
+  "nama": "Kab. Pulau Morotai",
+  "provinsi": "Maluku Utara",
+  "lat": 2.33,
+  "lon": 128.4,
+  "pendek": "MOROTAI"
+ },
+ {
+  "id": "kepulauan_sula",
+  "nama": "Kab. Kepulauan Sula",
+  "provinsi": "Maluku Utara",
+  "lat": -2.06,
+  "lon": 125.97,
+  "pendek": "SULA"
+ },
+ {
+  "id": "ambon",
+  "nama": "Kota Ambon",
+  "provinsi": "Maluku",
+  "lat": -3.7,
+  "lon": 128.18
+ },
+ {
+  "id": "buru",
+  "nama": "Kab. Buru",
+  "provinsi": "Maluku",
+  "lat": -3.4,
+  "lon": 126.6
+ },
+ {
+  "id": "buru_selatan",
+  "nama": "Kab. Buru Selatan",
+  "provinsi": "Maluku",
+  "lat": -3.85,
+  "lon": 126.7,
+  "pendek": "BURU SEL."
+ },
+ {
+  "id": "seram_bagian_barat",
+  "nama": "Kab. Seram Bagian Barat",
+  "provinsi": "Maluku",
+  "lat": -3.07,
+  "lon": 128.19,
+  "pendek": "SERAM BAR."
+ },
+ {
+  "id": "maluku_tengah",
+  "nama": "Kab. Maluku Tengah",
+  "provinsi": "Maluku",
+  "lat": -3.3,
+  "lon": 128.93,
+  "pendek": "MALTENG"
+ },
+ {
+  "id": "tual",
+  "nama": "Kota Tual",
+  "provinsi": "Maluku",
+  "lat": -5.64,
+  "lon": 132.75
+ },
+ {
+  "id": "kepulauan_aru",
+  "nama": "Kab. Kepulauan Aru",
+  "provinsi": "Maluku",
+  "lat": -5.77,
+  "lon": 134.22,
+  "pendek": "ARU"
+ },
+ {
+  "id": "tanimbar",
+  "nama": "Kab. Kepulauan Tanimbar",
+  "provinsi": "Maluku",
+  "lat": -7.98,
+  "lon": 131.3,
+  "pendek": "TANIMBAR"
+ }
+]
